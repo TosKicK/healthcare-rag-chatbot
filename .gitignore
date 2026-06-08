@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+models/
+vectorstore/
+
+outputs/logs/*.csv
+
+.env
+
+.vscode/
+
+*.pkl

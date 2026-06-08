@@ -1,0 +1,9 @@
+sentence-transformers
+faiss-cpu
+spacy
+pandas
+numpy
+gradio
+scikit-learn
+tqdm
+deep-translator

@@ -1,0 +1,22 @@
+Scheme Name: Rashtriya Swasthya Bima Yojana
+
+Overview:
+Government health insurance scheme for Below Poverty Line families.
+
+Eligibility:
+BPL families with eligible documentation.
+
+Benefits:
+Cashless hospitalization.
+Insurance coverage for medical treatment.
+
+Required Documents:
+BPL Card
+Ration Card
+Identity Proof
+
+Coverage:
+Hospitalization expenses up to scheme limits.
+
+Application Process:
+Registration through authorized enrolment centres.
