@@ -199,7 +199,7 @@ Features:
 ✅ Scheme Comparison
 ✅ English Support
 ✅ Hindi Support
-✅ Bengali Support
+
 ✅ Query Logging
 ✅ FAISS-based RAG Retrieval
 """
